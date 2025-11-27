@@ -1,2 +1,2 @@
 # spritebound
-Reddit Game Dev Hackathon Entry - 2025
+Mobile game idea in development.
